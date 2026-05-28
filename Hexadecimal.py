@@ -1,0 +1,14 @@
+a=0x1B
+print(a)
+
+b=0x2F
+print(b)
+
+c=0xAC
+print(c)
+
+d=0x1D4
+print(d)
+
+e=0x3E8
+print(e)
